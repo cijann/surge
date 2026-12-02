@@ -1,0 +1,12 @@
+#!name=SideStore Loopback (GitHub)
+#!desc=在 iOS 上用 Surge VIF 和 IP Rewrite reflect 为 SideStore 提供 10.7.0.1 本地回环。
+#!category=SideStore
+#!system=ios
+#!version=1.0.0
+
+[General]
+ipv6-vif = disabled
+tun-included-routes = %INSERT% 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
